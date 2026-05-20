@@ -38,7 +38,7 @@
                             how we can help build your vision.
                         </p>
                         <div class="row g-24">
-                            <div class="col-lg-6">
+                            <div class="col-xl-6 col-lg-12 col-md-6 col-12">
                                 <a href="tel:{{ config('contact.number') }}"
                                     class="quick-contact-page-1 d-block text-decoration-none" style="color: inherit;">
                                     <div class="icon">
@@ -46,12 +46,12 @@
                                             style="font-size: 24px; color: var(--color-primary);"></i>
                                     </div>
                                     <h5 class="title">Call Us :</h5>
-                                    <p style="color: var(--color-body);">
+                                    <p style="color: var(--color-body); word-break: break-all;">
                                         {{ config('contact.number') }}
                                     </p>
                                 </a>
                             </div>
-                            <div class="col-lg-6">
+                            <div class="col-xl-6 col-lg-12 col-md-6 col-12">
                                 <a href="mailto:{{ config('contact.email') }}"
                                     class="quick-contact-page-1 d-block text-decoration-none" style="color: inherit;">
                                     <div class="icon">
@@ -59,7 +59,7 @@
                                             style="font-size: 24px; color: var(--color-primary);"></i>
                                     </div>
                                     <h5 class="title">Email Us :</h5>
-                                    <p style="color: var(--color-body);">
+                                    <p style="color: var(--color-body); word-break: break-all;">
                                         {{ config('contact.email') }}
                                     </p>
                                 </a>

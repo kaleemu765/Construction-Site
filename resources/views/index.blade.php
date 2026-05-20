@@ -34,7 +34,7 @@
     <div class="about-service-main-wrapper rts-section-gap bg_white">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-xl-5 order-2 order-xl-1 mt-5 mt-xl-0">
+                <div class="col-lg-5 col-12 order-2 order-lg-1 mt-5 mt-lg-0">
                     <div class="thumbnail-main-wrapper-2">
                         <div class="reveal-item overflow-hidden aos-init">
                             <div class="reveal-animation reveal-end reveal-primary aos aos-init" data-aos="reveal-end">
@@ -43,7 +43,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-7 order-1 order-xl-2 pl--60 pl_md--0 pl_sm--10 pt_md--30 pt_sm--30">
+                <div class="col-lg-7 col-12 order-1 order-lg-2 pl--60 pl_md--0 pl_sm--10 pt_md--30 pt_sm--30">
                     <div class="about-content-area-two">
                         <div class="title-style-two-left">
                             <div class="sub-text">
@@ -106,8 +106,7 @@
                             With decades of industry experience, our team of skilled professionals brings in-depth
                             knowledge to every project, ensuring precision and structural integrity.
                         </p>
-                        <a href="tel:{{ config('contact.number') }}" class="rts-btn btn-primary mt-auto">Call
-                            Now</a>
+                        <a href="{{ route('contact') }}" class="rts-btn btn-primary mt-auto">Contact Us</a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-12">
@@ -121,8 +120,7 @@
                             Your satisfaction is our top priority. From the initial design phase to final handover,
                             we work closely with you to realize your vision perfectly.
                         </p>
-                        <a href="tel:{{ config('contact.number') }}" class="rts-btn btn-primary mt-auto">Call
-                            Now</a>
+                        <a href="{{ route('contact') }}" class="rts-btn btn-primary mt-auto">Contact Us</a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-12">
@@ -136,8 +134,7 @@
                             We stay ahead of industry trends by incorporating the latest BIM technologies and modern
                             sustainable construction techniques for a greener future.
                         </p>
-                        <a href="tel:{{ config('contact.number') }}" class="rts-btn btn-primary mt-auto">Call
-                            Now</a>
+                        <a href="{{ route('contact') }}" class="rts-btn btn-primary mt-auto">Contact Us</a>
                     </div>
                 </div>
             </div>
@@ -188,7 +185,8 @@
                                         style="width: 50px;">
                                 </div>
                                 <div class="content-wrapper">
-                                    <h2 class="counter title text-white"><span class="odometer" data-count="25">00</span>+
+                                    <h2 class="counter title text-white"><span class="odometer"
+                                            data-count="25">00</span>+
                                     </h2>
                                     <span class="deg text-white">Years of Excellence</span>
                                 </div>
@@ -209,7 +207,8 @@
                                         style="width: 50px;">
                                 </div>
                                 <div class="content-wrapper">
-                                    <h2 class="counter title text-white"><span class="odometer" data-count="100">00</span>%
+                                    <h2 class="counter title text-white"><span class="odometer"
+                                            data-count="100">00</span>%
                                     </h2>
                                     <span class="deg text-white">Client Satisfaction</span>
                                 </div>
@@ -230,7 +229,8 @@
                                         style="width: 50px;">
                                 </div>
                                 <div class="content-wrapper">
-                                    <h2 class="counter title text-white"><span class="odometer" data-count="50">00</span>+
+                                    <h2 class="counter title text-white"><span class="odometer"
+                                            data-count="50">00</span>+
                                     </h2>
                                     <span class="deg text-white">Expert Engineers</span>
                                 </div>
@@ -280,8 +280,8 @@
                     <!-- single service card start -->
                     <div class="rts-blog-card-one d-flex flex-column h-100">
                         <div class="thumbnail">
-                            <img src="{{ asset('assets/img/services/general-contracting.webp') }}" alt="General Contracting"
-                                style="height: 250px; object-fit: cover; width: 100%;">
+                            <img src="{{ asset('assets/img/services/general-contracting.webp') }}"
+                                alt="General Contracting" style="height: 250px; object-fit: cover; width: 100%;">
                         </div>
                         <div class="inner-wrapper d-flex flex-column flex-grow-1">
                             <h5 class="title" style="color: var(--color-title);">General Contracting</h5>
@@ -382,7 +382,7 @@
         <div class="container">
             <div class="row align-items-center">
 
-                <div class="col-xl-6 col-lg-12 pr_sm--0 pr_md--0 pr--60 order-2 order-xl-1">
+                <div class="col-lg-6 col-12 pr_sm--0 pr_md--0 pr--60 order-2 order-lg-1">
                     <div class="thumbnail-how-works">
                         <div class="reveal-item overflow-hidden aos-init">
                             <div class="reveal-animation reveal-end reveal-primary aos aos-init" data-aos="reveal-end">
@@ -392,7 +392,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-6 col-lg-12 pr_md--0 pr_sm--0 mb_md--30 mb_sm--30 order-1 order-xl-2">
+                <div class="col-lg-6 col-12 pr_md--0 pr_sm--0 mb_md--30 mb_sm--30 order-1 order-lg-2">
                     <div class="how-we-work-area-content-wrapper">
                         <div class="title-style-two-left mb--40">
                             <h2 class="title">How We Work</h2>
@@ -460,7 +460,8 @@
                                 <div class="accordion-item active">
                                     <h2 class="accordion-header" id="headingOne">
                                         <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                            data-bs-target="#collapseOne" aria-expanded="true"
+                                            aria-controls="collapseOne">
                                             What is the typical timeline for a construction project?
                                         </button>
                                     </h2>
@@ -474,13 +475,14 @@
                                 </div>
                                 <div class="accordion-item">
                                     <h2 class="accordion-header" id="headingTwo">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                            aria-controls="collapseTwo">
                                             How do you ensure project costs stay within budget?
                                         </button>
                                     </h2>
-                                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
-                                        data-bs-parent="#accordionExample">
+                                    <div id="collapseTwo" class="accordion-collapse collapse"
+                                        aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">We employ rigorous cost-estimation and value
                                             engineering. Regular budget reviews and transparent reporting ensure that we
                                             stay on track throughout the construction lifecycle.
@@ -489,15 +491,16 @@
                                 </div>
                                 <div class="accordion-item">
                                     <h2 class="accordion-header" id="headingThree">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#collapseThree" aria-expanded="false"
-                                            aria-controls="collapseThree">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                            aria-expanded="false" aria-controls="collapseThree">
                                             What permits and approvals are needed for my project?
                                         </button>
                                     </h2>
                                     <div id="collapseThree" class="accordion-collapse collapse"
                                         aria-labelledby="headingThree" data-bs-parent="#accordionExample">
-                                        <div class="accordion-body">Our team handles all local permits and zoning approvals.
+                                        <div class="accordion-body">Our team handles all local permits and zoning
+                                            approvals.
                                             We ensure your project complies with all building codes and safety regulations
                                             before and during construction.
                                         </div>
@@ -505,14 +508,14 @@
                                 </div>
                                 <div class="accordion-item">
                                     <h2 class="accordion-header" id="headingFour">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#collapseFour" aria-expanded="false"
-                                            aria-controls="collapseFour">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseFour"
+                                            aria-expanded="false" aria-controls="collapseFour">
                                             What permits and approvals are needed for my project?
                                         </button>
                                     </h2>
-                                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
-                                        data-bs-parent="#accordionExample">
+                                    <div id="collapseFour" class="accordion-collapse collapse"
+                                        aria-labelledby="headingFour" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">default, until the collapse plugin adds the
                                             appropriate classes that we use
                                             to style each element. These classes control the overall appearance
@@ -521,14 +524,14 @@
                                 </div>
                                 <div class="accordion-item">
                                     <h2 class="accordion-header" id="headingFive">
-                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                            data-bs-target="#collapseFive" aria-expanded="false"
-                                            aria-controls="collapseFive">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseFive"
+                                            aria-expanded="false" aria-controls="collapseFive">
                                             What permits and approvals are needed for my project?
                                         </button>
                                     </h2>
-                                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
-                                        data-bs-parent="#accordionExample">
+                                    <div id="collapseFive" class="accordion-collapse collapse"
+                                        aria-labelledby="headingFive" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">default, until the collapse plugin adds the
                                             appropriate classes that we use
                                             to style each element. These classes control the overall appearance
@@ -709,7 +712,8 @@
                                     <div class="quote-icon">
                                         <i class="fa-solid fa-quote-right"></i>
                                     </div>
-                                    <h3 class="title">"Outstanding commitment to safety and high-end residential finishing."
+                                    <h3 class="title">"Outstanding commitment to safety and high-end residential
+                                        finishing."
                                     </h3>
                                     <p class="disc">
                                         Working with Elever Construction on our luxury villa was a fantastic experience.
@@ -719,10 +723,10 @@
                                     <div class="user-details d-flex align-items-center justify-content-center">
                                         <div
                                             class="testimonial-avatar text-white rounded-circle d-flex align-items-center justify-content-center">
-                                            SL
+                                            FK
                                         </div>
                                         <div class="text-left">
-                                            <h5 class="name mb-0">Sarah Lawrence</h5>
+                                            <h5 class="name mb-0">Fatima Khalid</h5>
                                             <span class="degic">Client</span>
                                         </div>
                                     </div>
@@ -734,9 +738,12 @@
                                     <div class="quote-icon">
                                         <i class="fa-solid fa-quote-right"></i>
                                     </div>
-                                    <h3 class="title">"Exceptional quality and timely delivery of our retail showroom."</h3>
+                                    <h3 class="title">"Exceptional quality and timely delivery of our retail showroom."
+                                    </h3>
                                     <p class="disc">
-                                        I am highly impressed with their dedication to finishing details and strict adherence to structural safety. They completed our commercial project on time without any compromises.
+                                        I am highly impressed with their dedication to finishing details and strict
+                                        adherence to structural safety. They completed our commercial project on time
+                                        without any compromises.
                                     </p>
                                     <div class="user-details d-flex align-items-center justify-content-center">
                                         <div
@@ -758,7 +765,8 @@
                                     </div>
                                     <h3 class="title">"Highly professional team with transparent cost-estimates."</h3>
                                     <p class="disc">
-                                        Elever Construction provided a detailed estimate and kept us in the loop throughout. Their value engineering saved us costs while maintaining top-notch build quality.
+                                        Elever Construction provided a detailed estimate and kept us in the loop throughout.
+                                        Their value engineering saved us costs while maintaining top-notch build quality.
                                     </p>
                                     <div class="user-details d-flex align-items-center justify-content-center">
                                         <div
@@ -780,7 +788,9 @@
                                     </div>
                                     <h3 class="title">"Superb craftsmanship and attention to structural integrity."</h3>
                                     <p class="disc">
-                                        From foundation to the finishing touches, the engineering team showcased great expertise. Our healthcare clinic renovation was executed seamlessly and professionally.
+                                        From foundation to the finishing touches, the engineering team showcased great
+                                        expertise. Our healthcare clinic renovation was executed seamlessly and
+                                        professionally.
                                     </p>
                                     <div class="user-details d-flex align-items-center justify-content-center">
                                         <div
@@ -805,4 +815,13 @@
     <!-- rts testimonials area end -->
 
     @include('components.cta')
+
+    <style>
+        /* Hide FAQ image on screens 1025px wide and below */
+        @media only screen and (max-width: 1025px) {
+            .faq-inner-one .thumbnail-image {
+                display: none !important;
+            }
+        }
+    </style>
 @endsection
